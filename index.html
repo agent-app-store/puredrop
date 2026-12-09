@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PureDrop — Smart iPhone Photo Deduplication &amp; Lossless Resumable Transfer to Mac</title>
+  <meta name="description" content="PureDrop (净传) deduplicates similar photos 100% offline on iPhone and streams lossless originals to Mac with chunked resume, SHA-256 verification, and auto-archiving." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="PureDrop App Icon" />
+        <span>PureDrop</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#workflow">How It Works</a>
+        <a href="#features">Features</a>
+        <a href="#themes">Themes</a>
+        <a href="#requirements">Requirements</a>
+      </nav>
+      <a class="lang-switch" href="zh.html" aria-label="Switch to Simplified Chinese">中文</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="pill">✦ On-Device Vision Dedup · Zero-Drop Mac Transfer</div>
+        <h1>Deduplicate on iPhone. Transfer Lossless to Mac.</h1>
+        <p class="lead">
+          Filter out bursts and near-duplicate shots 100% offline with Apple <strong>Vision</strong>, then stream byte-for-byte lossless originals to your Mac with <strong>resumable chunks, SHA-256 verification, and automatic folder archiving</strong> — no more AirDrop disconnects.
+        </p>
+        <div class="hero-badges">
+          <span class="badge">100% Lossless Originals &amp; Live Photos</span>
+          <span class="badge">Chunked Resumable Transfer</span>
+          <span class="badge">3-Layer Offline Vision Dedup</span>
+          <span class="badge">EN · 中文 · 日本語 · 한국어</span>
+        </div>
+
+        <div class="showcase-banner">
+          <div class="device-card">
+            <img src="assets/PureDrop-en.png" alt="PureDrop for iOS and macOS showcase" />
+            <div class="device-label">PureDrop for iPhone &amp; Mac — Smart Dedup + Reliable Resumable Transfer</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>A Calm, Reliable Replacement for AirDrop</h2>
+          <p>Select a time range or album, let PureDrop pick the best shots, and stream thousands of originals straight into organized folders on your Mac.</p>
+        </div>
+        <div class="workflow">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Smart Offline Deduplication</h3>
+            <p>Our 3-layer engine (<strong>dHash + Vision FeaturePrint + Aesthetics</strong>) clusters bursts and similar angles on-device, picking the sharpest frame automatically.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Review &amp; Fine-Tune</h3>
+            <p>Switch instantly between <strong>Light / Balanced / Strict</strong> levels, inspect similar groups with full-screen pinch-to-zoom, and adjust any selection in one tap.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Resumable Lossless Transfer</h3>
+            <p>Auto-discover your Mac over LAN/AWDL, stream 2 MB verified chunks with <strong>SHA-256</strong> checks, skip already-sent photos, and auto-archive by date or album.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Built for Real-World Camera Rolls</h2>
+          <p>Engineered to handle thousands of high-resolution photos and Live Photos without crashing, overheating, or duplicating files.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🧠</div>
+            <h3>3-Layer On-Device Dedup</h3>
+            <p>Combines 64-bit dHash, Apple Vision FeaturePrint, and iOS 18+ Aesthetics scoring with a persistent SQLite fingerprint cache — 100% offline.</p>
+            <div class="tag-list">
+              <span class="tag">Light</span>
+              <span class="tag">Balanced</span>
+              <span class="tag">Strict</span>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Resumable Chunked Transfer</h3>
+            <p>Streams files in 2 MB chunks to <code>.part</code> staging files with constant low memory usage. Pause, resume, or reconnect anytime without restarting from zero.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">💎</div>
+            <h3>100% Byte-for-Byte Lossless</h3>
+            <p>Exports raw <code>PHAssetResource</code> files (HEIC, JPEG, PNG, ProRAW, Live Photo HEIC+MOV) with zero re-encoding, full EXIF/GPS, and SHA-256 verification.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🗂️</div>
+            <h3>Incremental Skip &amp; Auto-Archive</h3>
+            <p>Mac maintains a local SQLite index to skip already-transferred photos automatically and files new imports neatly into folders or Apple Photos.</p>
+            <div class="tag-list">
+              <span class="tag">Year / Month</span>
+              <span class="tag">Capture Date</span>
+              <span class="tag">Album</span>
+              <span class="tag">Apple Photos</span>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🧹</div>
+            <h3>Safe Post-Transfer Cleanup</h3>
+            <p>After SHA-256 verified delivery to your Mac, free up iPhone storage in one tap by moving filtered duplicates safely to iOS Recently Deleted (30-day recovery).</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🌐</div>
+            <h3>4 Built-In Languages</h3>
+            <p>Native SwiftUI on both iPhone and Mac (with Menu Bar receiver), automatically following your system language.</p>
+            <div class="tag-list">
+              <span class="tag">English</span>
+              <span class="tag">简体中文</span>
+              <span class="tag">日本語</span>
+              <span class="tag">한국어</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="themes" class="section">
+      <div class="container">
+        <div class="theme-panel">
+          <div class="section-header" style="margin-bottom: 12px;">
+            <h2>6 Curated Paper Themes</h2>
+            <p>Click a swatch below to preview how PureDrop adapts its calm, low-saturation palette across iPhone and Mac.</p>
+          </div>
+          <div class="theme-swatches" id="themeSwatches">
+            <button class="swatch-btn active" data-bg="#fcf7f2" data-surface="#ffffff" data-primary="#994a33" data-soft="rgba(153,74,51,0.10)">
+              <span class="swatch-dot" style="background:#fcf7f2"><span class="swatch-dot-inner" style="background:#994a33"></span></span>
+              Warm Brown
+            </button>
+            <button class="swatch-btn" data-bg="#f2e4e7" data-surface="#fafaf6" data-primary="#3b2226" data-soft="rgba(59,34,38,0.10)">
+              <span class="swatch-dot" style="background:#f2e4e7"><span class="swatch-dot-inner" style="background:#3b2226"></span></span>
+              Red Bean
+            </button>
+            <button class="swatch-btn" data-bg="#dce5db" data-surface="#f6f9f5" data-primary="#b24032" data-soft="rgba(178,64,50,0.10)">
+              <span class="swatch-dot" style="background:#dce5db"><span class="swatch-dot-inner" style="background:#b24032"></span></span>
+              Vintage Sage
+            </button>
+            <button class="swatch-btn" data-bg="#e8e0d7" data-surface="#faf7f4" data-primary="#1e8883" data-soft="rgba(30,136,131,0.10)">
+              <span class="swatch-dot" style="background:#e8e0d7"><span class="swatch-dot-inner" style="background:#1e8883"></span></span>
+              Teal Clay
+            </button>
+            <button class="swatch-btn" data-bg="#d3e0ec" data-surface="#f7fafc" data-primary="#0e3352" data-soft="rgba(14,51,82,0.10)">
+              <span class="swatch-dot" style="background:#d3e0ec"><span class="swatch-dot-inner" style="background:#0e3352"></span></span>
+              Deep Sea
+            </button>
+            <button class="swatch-btn" data-bg="#e6ddd0" data-surface="#faf7f2" data-primary="#c85840" data-soft="rgba(200,88,64,0.10)">
+              <span class="swatch-dot" style="background:#e6ddd0"><span class="swatch-dot-inner" style="background:#c85840"></span></span>
+              Warm Sand
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="requirements" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>System Requirements</h2>
+          <p>100% local network transfer — no cloud accounts, no subscriptions, no internet required.</p>
+        </div>
+        <div class="req-box">
+          <div class="req-item">
+            <h3>iOS (iPhone &amp; iPad)</h3>
+            <p>Requires iOS 17.0 or later. iOS 18.0+ enables Apple's native Vision Image Aesthetics scoring for even smarter best-frame selection.</p>
+          </div>
+          <div class="req-item">
+            <h3>macOS (Apple Silicon &amp; Intel)</h3>
+            <p>Requires macOS 14.0 (Sonoma) or later. Runs quietly in your Menu Bar and supports archiving to internal storage or external SSDs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>PureDrop (净传)</strong> · Crafted with SwiftUI, Apple Vision &amp; Network.framework · <a href="zh.html">切换到简体中文</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.swatch-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.swatch-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const root = document.documentElement;
+        root.style.setProperty('--bg', btn.dataset.bg);
+        root.style.setProperty('--surface', btn.dataset.surface);
+        root.style.setProperty('--primary', btn.dataset.primary);
+        root.style.setProperty('--primary-soft', btn.dataset.soft);
+      });
+    });
+  </script>
+</body>
+</html>

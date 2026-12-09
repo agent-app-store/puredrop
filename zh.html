@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PureDrop 净传 — iPhone 智能照片去重与超稳无损高速传图至 Mac</title>
+  <meta name="description" content="PureDrop 净传是一款 100% 纯端侧离线智能照片去重与高可靠断点续传工具。先在 iPhone 去重精选最佳帧，再以分片校验无损直传 Mac 并自动归档。" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="zh.html">
+        <img src="assets/icon.png" alt="PureDrop 净传应用图标" />
+        <span>PureDrop 净传</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#workflow">使用流程</a>
+        <a href="#features">核心特性</a>
+        <a href="#themes">主题配色</a>
+        <a href="#requirements">系统要求</a>
+      </nav>
+      <a class="lang-switch" href="index.html" aria-label="Switch to English">EN</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="pill">✦ 端侧 Vision 智能去重 · 告别 AirDrop 断线崩溃</div>
+        <h1>iPhone 智能去重，无损断点直传 Mac。</h1>
+        <p class="lead">
+          先用 Apple 原生 <strong>Vision</strong> 在 iPhone 本地离线筛选同景多拍与连拍废片，再通过自研<strong>分片断点续传协议 + SHA-256 校验</strong>将原图无损传至 Mac 自动按年月/相册归档。
+        </p>
+        <div class="hero-badges">
+          <span class="badge">100% 字节级无损 · Live Photo 保真</span>
+          <span class="badge">2MB 分片断点续传 · 零 OOM</span>
+          <span class="badge">三层离线视觉去重</span>
+          <span class="badge">中文 · EN · 日本語 · 한국어</span>
+        </div>
+
+        <div class="showcase-banner">
+          <div class="device-card">
+            <img src="assets/PureDrop-cn.png" alt="PureDrop 净传 iOS 与 macOS 双端展示" />
+            <div class="device-label">PureDrop 净传双端协同 — 端侧去重精选 + 超稳高速传图</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>三步告别相似废片与 AirDrop 痛点</h2>
+          <p>打开即连、全程局域网离线，无需登录账号、不经云端服务器，万张原图也能稳健落盘。</p>
+        </div>
+        <div class="workflow">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>端侧三层智能去重</h3>
+            <p>融合 <strong>64-bit dHash + Vision 特征指纹 + 美学评分</strong>，自动折叠同景多拍与连拍微调，挑出最清晰好看的唯一代表帧。</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>三档微调与全屏放大</h3>
+            <p>支持 <strong>轻度 / 均衡 / 强力</strong> 基于本地缓存毫秒级重算；展开相似组可双指放大原图对比，随心切换保留帧。</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>断点续传与自动归档</h3>
+            <p>Bonjour 自动发现 Mac，2MB 流式分片传输并做 <strong>SHA-256</strong> 校验，自动跳过已传照片，按年月/相册或直入「照片」库归档。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>为真实万级相册深度打磨</h2>
+          <p>从视觉去重算法到底层二进制传输协议，每一个细节都围绕「省心、无损、不中断」构建。</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🧠</div>
+            <h3>三层融合端侧去重</h3>
+            <p>结合感知哈希、Apple Vision 视觉指纹与 iOS 18+ 美学评分，搭配独立 SQLite 指纹缓存，二次扫描秒级完成，100% 离线隐私。</p>
+            <div class="tag-list">
+              <span class="tag">轻度</span>
+              <span class="tag">均衡</span>
+              <span class="tag">强力</span>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>分片级断点续传</h3>
+            <p>2MB 流式分片写入 <code>.part</code> 临时文件，内存恒定低占用；支持随时暂停、断网重连后从断点继续，绝不白传。</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">💎</div>
+            <h3>字节级 100% 无损保真</h3>
+            <p>直接导出系统底层 <code>PHAssetResource</code>（HEIC / JPEG / PNG / ProRAW / Live Photo 静图+视频），零转码损耗，EXIF/GPS 完整保留。</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🗂️</div>
+            <h3>增量跳过 &amp; 智能归档</h3>
+            <p>Mac 端本地维护已传索引，已传照片秒级跳过；支持外接移动硬盘，按模板自动建目录或合体写入 macOS「照片」App。</p>
+            <div class="tag-list">
+              <span class="tag">按年/月</span>
+              <span class="tag">按拍摄日</span>
+              <span class="tag">按相册</span>
+              <span class="tag">直入照片库</span>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🧹</div>
+            <h3>传后安全空间释放</h3>
+            <p>传输校验 100% 成功后，一键将本次被过滤的重复废片移入 iOS 系统「最近删除」（保留 30 天可恢复），轻松释放手机空间。</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🌐</div>
+            <h3>原生双端 &amp; 四国语言</h3>
+            <p>iOS 与 macOS 均采用原生 SwiftUI 打造，Mac 端常驻菜单栏无感接收，内置四国语言自动跟随系统切换。</p>
+            <div class="tag-list">
+              <span class="tag">简体中文</span>
+              <span class="tag">English</span>
+              <span class="tag">日本語</span>
+              <span class="tag">한국어</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="themes" class="section">
+      <div class="container">
+        <div class="theme-panel">
+          <div class="section-header" style="margin-bottom: 12px;">
+            <h2>6 套雅致纸感主题方案</h2>
+            <p>点击下方色块，立即预览 PureDrop 在 iPhone 与 Mac 双端一致的低饱和护眼配色。</p>
+          </div>
+          <div class="theme-swatches" id="themeSwatches">
+            <button class="swatch-btn active" data-bg="#fcf7f2" data-surface="#ffffff" data-primary="#994a33" data-soft="rgba(153,74,51,0.10)">
+              <span class="swatch-dot" style="background:#fcf7f2"><span class="swatch-dot-inner" style="background:#994a33"></span></span>
+              经典暖棕
+            </button>
+            <button class="swatch-btn" data-bg="#f2e4e7" data-surface="#fafaf6" data-primary="#3b2226" data-soft="rgba(59,34,38,0.10)">
+              <span class="swatch-dot" style="background:#f2e4e7"><span class="swatch-dot-inner" style="background:#3b2226"></span></span>
+              浓情红豆
+            </button>
+            <button class="swatch-btn" data-bg="#dce5db" data-surface="#f6f9f5" data-primary="#b24032" data-soft="rgba(178,64,50,0.10)">
+              <span class="swatch-dot" style="background:#dce5db"><span class="swatch-dot-inner" style="background:#b24032"></span></span>
+              复古红绿
+            </button>
+            <button class="swatch-btn" data-bg="#e8e0d7" data-surface="#faf7f4" data-primary="#1e8883" data-soft="rgba(30,136,131,0.10)">
+              <span class="swatch-dot" style="background:#e8e0d7"><span class="swatch-dot-inner" style="background:#1e8883"></span></span>
+              青碧素雅
+            </button>
+            <button class="swatch-btn" data-bg="#d3e0ec" data-surface="#f7fafc" data-primary="#0e3352" data-soft="rgba(14,51,82,0.10)">
+              <span class="swatch-dot" style="background:#d3e0ec"><span class="swatch-dot-inner" style="background:#0e3352"></span></span>
+              深海蔚蓝
+            </button>
+            <button class="swatch-btn" data-bg="#e6ddd0" data-surface="#faf7f2" data-primary="#c85840" data-soft="rgba(200,88,64,0.10)">
+              <span class="swatch-dot" style="background:#e6ddd0"><span class="swatch-dot-inner" style="background:#c85840"></span></span>
+              暖阳暖沙
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="requirements" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>系统要求</h2>
+          <p>100% 局域网本地直连，无需外网、无需账号，隐私数据绝不离开你的设备。</p>
+        </div>
+        <div class="req-box">
+          <div class="req-item">
+            <h3>iOS 端（iPhone &amp; iPad）</h3>
+            <p>需要 iOS 17.0 及以上系统；在 iOS 18.0+ 设备上将自动启用 Apple Vision 原生美学评分以获得更精准的代表帧优选。</p>
+          </div>
+          <div class="req-item">
+            <h3>macOS 端（Apple 芯片 &amp; Intel）</h3>
+            <p>需要 macOS 14.0（Sonoma）及以上系统；支持常驻菜单栏无感接收与外接移动硬盘直接归档。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>PureDrop 净传</strong> · 基于 SwiftUI、Apple Vision 与 Network.framework 打造 · <a href="index.html">Switch to English</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.swatch-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.swatch-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const root = document.documentElement;
+        root.style.setProperty('--bg', btn.dataset.bg);
+        root.style.setProperty('--surface', btn.dataset.surface);
+        root.style.setProperty('--primary', btn.dataset.primary);
+        root.style.setProperty('--primary-soft', btn.dataset.soft);
+      });
+    });
+  </script>
+</body>
+</html>
