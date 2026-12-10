@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隐私保护声明 — PureDrop 净传</title>
+  <meta name="description" content="PureDrop 净传隐私保护声明：100% 纯本地离线相册去重、分类、清理与局域网点对点无损传图。不连接互联网、零云端上传、零广告追踪。" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .privacy-article {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 56px 24px 88px;
+    }
+    .privacy-article h1 {
+      font-size: clamp(32px, 5vw, 44px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin-bottom: 12px;
+      line-height: 1.15;
+    }
+    .pub-date {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 36px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .privacy-section {
+      margin-bottom: 36px;
+    }
+    .privacy-section h2 {
+      font-size: 21px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      letter-spacing: -0.015em;
+    }
+    .privacy-section p {
+      color: var(--muted);
+      font-size: 15.5px;
+      line-height: 1.85;
+      margin-bottom: 14px;
+      text-align: justify;
+    }
+    .privacy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+      margin: 16px 0;
+    }
+    .privacy-card ul {
+      padding-left: 20px;
+      color: var(--muted);
+      line-height: 1.85;
+      font-size: 15px;
+    }
+    .privacy-card li {
+      margin-bottom: 10px;
+      text-align: justify;
+    }
+    .privacy-card li:last-child {
+      margin-bottom: 0;
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="zh.html">
+        <img src="assets/icon.png" alt="PureDrop 净传应用图标" />
+        <span>PureDrop 净传</span>
+      </a>
+      <div class="nav-actions">
+        <a class="lang-switch" href="privacy-en.html" aria-label="Switch to English">English</a>
+        <a class="lang-switch" href="zh.html">返回首页</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="privacy-article">
+    <div class="pill">✦ 隐私保护与安全声明</div>
+    <h1>隐私保护声明</h1>
+    <div class="pub-date">最后更新：2026 年 12 月 · PureDrop 净传（iOS &amp; macOS）</div>
+
+    <div class="privacy-section">
+      <h2>🔒 1. 零服务器架构 · 100% 纯本地服务</h2>
+      <p>
+        <strong>PureDrop 净传</strong>是一款专注于 iPhone 与 Mac 的相册去重、照片分类、空间清理与无损传图工具。自设计之初，我们始终坚守一项核心原则：<strong>您的照片与隐私数据 100% 归您个人所有，绝不上传或输出至任何外部服务器。</strong>
+      </p>
+      <div class="privacy-card">
+        <ul>
+          <li><strong>无云端服务器 · 不连接互联网：</strong>PureDrop 不搭建、不运营任何收集用户数据的云端业务服务器，无需注册登录账号，全部核心功能均无需连接互联网即可完整运行。</li>
+          <li><strong>iOS / macOS 原生沙盒保护：</strong>视觉指纹派生缓存（SQLite）、照片分类标签索引与操作历史记录（SwiftData）均仅保存在您设备本地的系统安全沙盒内。</li>
+          <li><strong>不复制原图、零额外占用：</strong>照片标签分类与统计分析仅通过系统 <code>PHAsset.localIdentifier</code> 本地引用，不会复制您的原图，更不会对外输出您的任何相册内容。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="privacy-section">
+      <h2>🧠 2. 100% 端侧离线视觉智能</h2>
+      <p>
+        PureDrop 的所有智能识别能力——包括 64-bit dHash 感知哈希、Apple 原生 <code>VNGenerateImageFeaturePrintRequest</code> 相似照片视觉指纹、场景标签分析、iOS 18+ 美学评分，以及相机实拍 EXIF/TIFF 物理光学验真——均完全运行在您 iPhone 本地的 Apple 芯片与神经网络引擎上。
+      </p>
+      <p>
+        您的照片原图、缩略图、拍摄时间、地理位置及任何元数据均不会被发送至任何第三方 AI 接口或远程服务器。
+      </p>
+    </div>
+
+    <div class="privacy-section">
+      <h2>📡 3. 仅限局域网点对点直连传输</h2>
+      <p>
+        仅当您主动选择您本人的 Mac 电脑并点击<strong>「传到 Mac」</strong>时，应用才会通过 Apple 原生 <code>Network.framework</code> 与 Bonjour（<code>_puredrop._tcp</code>）在本地局域网（Wi-Fi / AWDL）内将您选中的照片直接传输至您的 Mac。
+      </p>
+      <div class="privacy-card">
+        <ul>
+          <li><strong>端到端本地直连：</strong>数据仅在您的 iPhone 与 Mac 之间点对点传输，全程不经过任何第三方中转服务器或互联网云端。</li>
+          <li><strong>SHA-256 完整性校验：</strong>每个分片文件在 Mac 端均经过整文件 SHA-256 校验后原子落盘，并支持可选 6 位安全配对码校验。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="privacy-section">
+      <h2>🛡️ 4. 权限最小化与安全可控</h2>
+      <div class="privacy-card">
+        <ul>
+          <li><strong>系统相册权限（首次启动可选）：</strong>仅用于在您本地设备上执行相似照片去重、相册统计分析、标签整理、清理及您主动发起的传图操作。您可随时在 iOS 系统设置中修改或关闭该权限。</li>
+          <li><strong>局域网权限：</strong>仅用于自动发现并直连同一局域网下运行 PureDrop Mac 的电脑。</li>
+          <li><strong>安全删除保障：</strong>任何清理重复照片、清除无用照片或删除已传原照片的操作，均会唤起 iOS 系统原生二次确认弹框，且仅移入系统<strong>「最近删除」</strong>（保留 30 天随时可恢复）。删除自定义标签仅解除标签关联，绝不删除原照片。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="privacy-section">
+      <h2>🚫 5. 零广告 · 零第三方行为追踪</h2>
+      <p>
+        PureDrop 不接入任何第三方广告 SDK、行为统计 SDK、数据经纪商或追踪器。我们不收集、不存储、不出售、亦不向任何第三方共享您的任何个人信息。
+      </p>
+    </div>
+
+    <div class="privacy-section">
+      <h2>✉️ 6. 联系我们</h2>
+      <p>
+        如您对本隐私保护声明或 PureDrop 的数据安全机制有任何疑问，欢迎通过官方项目主页 <a href="https://github.com/agent-app-store/puredrop" style="color: var(--primary); font-weight: 600;">github.com/agent-app-store/puredrop</a> 或访问 <a href="https://puredrop.tabenren.com/zh.html" style="color: var(--primary); font-weight: 600;">puredrop.tabenren.com</a> 与我们联系。
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>PureDrop 净传</strong> · 纯本地离线 · 绝对隐私保护 · <a href="privacy-en.html">View English Privacy Policy</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PureDrop (净传)</title>
+  <meta name="description" content="PureDrop Privacy Policy: 100% local-first photo deduplication, cleanup, tagging, and peer-to-peer LAN transfer to Mac. Zero internet uploads, zero tracking, zero ads." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .privacy-article {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 56px 24px 88px;
+    }
+    .privacy-article h1 {
+      font-size: clamp(32px, 5vw, 44px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin-bottom: 12px;
+      line-height: 1.15;
+    }
+    .pub-date {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 36px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .privacy-section {
+      margin-bottom: 36px;
+    }
+    .privacy-section h2 {
+      font-size: 21px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      letter-spacing: -0.015em;
+    }
+    .privacy-section p {
+      color: var(--muted);
+      font-size: 15.5px;
+      line-height: 1.8;
+      margin-bottom: 14px;
+      text-align: justify;
+    }
+    .privacy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+      margin: 16px 0;
+    }
+    .privacy-card ul {
+      padding-left: 20px;
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: 15px;
+    }
+    .privacy-card li {
+      margin-bottom: 10px;
+      text-align: justify;
+    }
+    .privacy-card li:last-child {
+      margin-bottom: 0;
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="PureDrop App Icon" />
+        <span>PureDrop</span>
+      </a>
+      <div class="nav-actions">
+        <a class="lang-switch" href="privacy.html" aria-label="Switch to Simplified Chinese">简体中文</a>
+        <a class="lang-switch" href="index.html">Back to Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="privacy-article">
+    <div class="pill">✦ Privacy Policy &amp; Security Statement</div>
+    <h1>Privacy Policy</h1>
+    <div class="pub-date">Last Updated: December 2026 · PureDrop (iOS &amp; macOS)</div>
+
+    <div class="privacy-section">
+      <h2>🔒 1. Zero-Server Architecture &amp; 100% Local Processing</h2>
+      <p>
+        <strong>PureDrop (净传)</strong> is a photo library deduplication, organization, and lossless transfer utility for iPhone and Mac. From day one, PureDrop was built around a single uncompromising principle: <strong>your photos and metadata belong exclusively to you and never leave your devices to any external server.</strong>
+      </p>
+      <div class="privacy-card">
+        <ul>
+          <li><strong>No Cloud Servers &amp; No Internet Required:</strong> PureDrop does not operate any backend servers, does not require account registration or login, and does not connect to the internet for any core functionality.</li>
+          <li><strong>Local Sandbox Storage Only:</strong> Visual fingerprint caches (SQLite), photo tag indexes, and activity history records (SwiftData) are stored exclusively inside your device's native encrypted app sandbox.</li>
+          <li><strong>Zero Image Duplication:</strong> Photo tags and analytics reference your system photo library locally via Apple's <code>PHAsset.localIdentifier</code> without creating duplicate copies or exporting photos externally.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="privacy-section">
+      <h2>🧠 2. 100% On-Device Apple Vision Intelligence</h2>
+      <p>
+        All visual analysis — including perceptual hashing (64-bit dHash), similarity clustering via Apple's native <code>VNGenerateImageFeaturePrintRequest</code>, scene classification, iOS 18+ image aesthetics scoring, and EXIF/TIFF optical camera verification — executes strictly on-device on your iPhone's Apple Silicon and Neural Engine.
+      </p>
+      <p>
+        Your photos, thumbnails, EXIF metadata, capture dates, and GPS coordinates are never transmitted to any third-party AI API or remote service.
+      </p>
+    </div>
+
+    <div class="privacy-section">
+      <h2>📡 3. Direct Local LAN Peer-to-Peer Transfer</h2>
+      <p>
+        Only when you explicitly select your own Mac and tap <strong>Send to Mac</strong> will PureDrop transfer your selected original files directly over your local Wi-Fi or Apple AWDL peer-to-peer network using Apple's <code>Network.framework</code> and Bonjour (<code>_puredrop._tcp</code>).
+      </p>
+      <div class="privacy-card">
+        <ul>
+          <li><strong>Direct Device-to-Device:</strong> Files stream directly from your iPhone to your Mac with zero cloud relays or intermediary servers.</li>
+          <li><strong>End-to-End Integrity:</strong> Every transferred file is verified byte-for-byte with SHA-256 checksums before atomic archiving on your Mac, with optional 6-digit pairing code verification.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="privacy-section">
+      <h2>🛡️ 4. Minimal Permissions &amp; User Control</h2>
+      <div class="privacy-card">
+        <ul>
+          <li><strong>Photo Library Permission (Optional at Launch):</strong> Used solely for local deduplication, photo analytics, tagging, cleanup, and user-initiated transfer to your Mac. You may change or revoke this permission anytime in iOS Settings.</li>
+          <li><strong>Local Network Permission:</strong> Used solely to discover and connect to PureDrop Mac on your local Wi-Fi / AWDL network.</li>
+          <li><strong>Safe Deletions:</strong> Any deletion of duplicate, unused, or transferred photos requires native iOS system confirmation and moves items safely to iOS <strong>Recently Deleted</strong> (recoverable for 30 days). Deleting a custom tag never deletes your original photos.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="privacy-section">
+      <h2>🚫 5. Zero Advertisements &amp; Zero Third-Party Tracking</h2>
+      <p>
+        PureDrop contains zero third-party advertising SDKs, zero analytics beacons, zero crash-reporting trackers, and zero data brokers. We do not collect, sell, rent, or share any personal information.
+      </p>
+    </div>
+
+    <div class="privacy-section">
+      <h2>✉️ 6. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy or how PureDrop protects your data, please reach out via our official repository at <a href="https://github.com/agent-app-store/puredrop" style="color: var(--primary); font-weight: 600;">github.com/agent-app-store/puredrop</a> or visit <a href="https://puredrop.tabenren.com/" style="color: var(--primary); font-weight: 600;">puredrop.tabenren.com</a>.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>PureDrop (净传)</strong> · Local-First · 100% Offline Privacy · <a href="privacy.html">查看简体中文隐私声明</a></p>
+    </div>
+  </footer>
+</body>
+</html>
